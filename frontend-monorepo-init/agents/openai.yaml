@@ -1,4 +1,4 @@
 interface:
-  display_name: "前端 Monorepo 初始化"
-  short_description: "初始化 Vite Vue 前端 monorepo"
-  default_prompt: "使用 $frontend-monorepo-init 从维护模板初始化一个新的前端 monorepo。"
+  display_name: "Frontend Monorepo Initializer"
+  short_description: "Initialize a Vite Vue frontend monorepo"
+  default_prompt: "Use $frontend-monorepo-init to initialize a new frontend monorepo from the maintained template."
